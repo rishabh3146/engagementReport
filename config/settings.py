@@ -1,0 +1,10 @@
+VIDEO_PATH = "data/Classroom.mp4"
+
+DETECT_MODEL = "yolo26x.pt"
+POSE_MODEL = "yolo26l-pose.pt"
+
+CONF = 0.25
+IMGSZ = 1280
+
+ENGAGED_THRESHOLD = 0.6
+SMOOTH_WINDOW = 30
